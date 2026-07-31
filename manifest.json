@@ -1,0 +1,16 @@
+{
+  "name": "Zyncx Wallpapers",
+  "short_name": "Zyncx",
+  "description": "Wallpapers gratis y sin anuncios",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f13",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3342/3342137.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
